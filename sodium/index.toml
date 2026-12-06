@@ -136,6 +136,11 @@ hash = "4cfebbb345928efd7a80120ac72eaa5e262ad19840d67026615380ee77044ae3"
 metafile = true
 
 [[files]]
+file = "mods/neocraft-ui.pw.toml"
+hash = "cd585a861337098627c4c75a552f71374fc6f799c5d07e0e17e1d538fc59ddcb"
+metafile = true
+
+[[files]]
 file = "mods/ore-harvester.pw.toml"
 hash = "4b31f37f63c56cd6a2f54f2e074871b9c68a33c2f54115dbc291dbecc52d682c"
 metafile = true
@@ -177,7 +182,7 @@ metafile = true
 
 [[files]]
 file = "options.txt"
-hash = "1b402a2900ef177b171613f45295a9e4aab80846158cd2c8722c1996958d401d"
+hash = "a6ec2b4200e3573b8f4eec41f5dd7f7c82b9a806dc858f6d336e8810cc92924b"
 
 [[files]]
 file = "resourcepacks/OptiArk Resources/assets/minecraft/textures/gui/title/edition.png"

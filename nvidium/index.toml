@@ -136,6 +136,11 @@ hash = "4cfebbb345928efd7a80120ac72eaa5e262ad19840d67026615380ee77044ae3"
 metafile = true
 
 [[files]]
+file = "mods/neocraft-ui.pw.toml"
+hash = "cd585a861337098627c4c75a552f71374fc6f799c5d07e0e17e1d538fc59ddcb"
+metafile = true
+
+[[files]]
 file = "mods/nvidium.pw.toml"
 hash = "2eee80556ec65f23a63ade753ad026ef402a7b3df4481aaf72895792e4d297a3"
 metafile = true
