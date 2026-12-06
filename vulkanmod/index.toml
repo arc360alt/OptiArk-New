@@ -148,6 +148,11 @@ hash = "5589b35ab770daa5deb3d5ee1b1279c2eafe2334ad17e140b51e68f121123047"
 metafile = true
 
 [[files]]
+file = "mods/neocraft-ui.pw.toml"
+hash = "f06c38aadd5f2ebea541c13dc8efab19b2f6fdd45ab9c304dec3c4deb2c4fefa"
+metafile = true
+
+[[files]]
 file = "mods/not-enough-vulkan.pw.toml"
 hash = "cada478774a872ba6712e59f61a57784f7f7287be8b25802a5344d0f04916e37"
 metafile = true
