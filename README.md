@@ -13,6 +13,16 @@ If you feel like a version should be supported for this pack, then use the updat
 #### Usage: ``./upgrade-pack.sh <pack-folder> <new-mc-version>``
 #### Example: ``./upgrade-pack.sh sodium 1.21.10``
 
+# update-mods.py Usage
+#### Discription: Updates every mod in a pack to its newest version for the pack's MC version, then rolls mods back until they're all compatible (reads each jar's fabric.mod.json). Iris is always kept at its newest version and Sodium at the exact version Iris pins (or the oldest Sodium release if there's no pin). Sodium Extra etc. get rolled back to match.
+#### Usage: ``./update-mods.py <pack-folder> [--dry-run] [--allow-beta] [--allow-alpha] [--keep-loader] [--disable-unresolved]``
+#### Example: ``./update-mods.py nvidium --dry-run``
+
+# build-all.sh Usage
+#### Discription: Refreshes and exports every pack (or just the ones you name) as a Modrinth .mrpack into the out/ folder for test launching.
+#### Usage: ``./build-all.sh [pack-folder...]``
+#### Example: ``./build-all.sh`` or ``./build-all.sh sodium nvidium``
+
 # disable-mod.sh Usage
 #### Discription: Lets you disable mods in any of the 3 packs
 #### Usage: ``./disable-mod.sh sodium nvidium``
