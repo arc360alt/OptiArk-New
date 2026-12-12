@@ -1,5 +1,9 @@
-# 26.1:
-- MUtils - Perminantly Removed from the Modpack as it has seen no new updates since 1.21.5, ill make my own solution probably.
-- Fancymenu and its dependencies (Konkrete, Melody) - Not updated to 26.1 yet
-- Krypton - Not updated to 26.1 Yet.
-- Chunky - Not updated to 26.1 yet.
+# 26.4 Sodium:
+- Chunky: Not supported yet
+- Ferrite Core: Not supported yet
+
+# 26.4 Nvidium:
+- Nvidium is not supported on 26.4 yet
+
+# 26.4 Vulkanmod
+- Vulkanmod is not supported on 26.4 yet

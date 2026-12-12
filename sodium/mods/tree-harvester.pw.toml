@@ -1,13 +1,13 @@
 name = "Tree Harvester"
-filename = "treeharvester-26.3.0-11.1.jar"
+filename = "treeharvester-26.4.0-11.1.jar"
 side = "server"
 
 [download]
-url = "https://cdn.modrinth.com/data/abooMhox/versions/GCpaubja/treeharvester-26.3.0-11.1.jar"
+url = "https://cdn.modrinth.com/data/abooMhox/versions/aARfqJDj/treeharvester-26.4.0-11.1.jar"
 hash-format = "sha512"
-hash = "84731970996283590deb7cd6402c3462c626acba20e3e1a5caf232d533fbff4a2999561c598a0093367a78bcd57f12888237165ad2bdbe6138af2bce4bbb6442"
+hash = "92fa17b0efee54a4f4d61e2d5ce2f47f6c8c6de3a4518d67145967a476b135cd3856ad0a41204a7e82d5e7bc3b3884d2e48ecc5ccec8766e3448d527a2e912f5"
 
 [update]
 [update.modrinth]
 mod-id = "abooMhox"
-version = "GCpaubja"
+version = "aARfqJDj"

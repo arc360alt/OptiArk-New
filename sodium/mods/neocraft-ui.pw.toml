@@ -1,8 +1,8 @@
 name = "NeoCraft UI"
-filename = "neocraft_ui-1.0.0+26.3.jar"
+filename = "neocraft_ui-1.2.3+26.4.jar"
 side = "client"
 
 [download]
-url = "https://github.com/arc360alt/NeoCraft-Client/releases/download/v1.0.0/neocraft_ui-1.0.0+26.3.jar"
+url = "https://github.com/arc360alt/NeoCraft-Client/releases/download/v1.2.3/neocraft_ui-1.2.3+26.4.jar"
 hash-format = "sha256"
-hash = "ee6d43c832d453a8b9f9935b772711e9cb580cad197ec7a1a869461503e549f7"
+hash = "cd4b24cdaecc4a4ac4c2c5040b5b8c830646b46bd48b99544d65269e27337a78"

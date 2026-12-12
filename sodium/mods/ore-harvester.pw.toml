@@ -1,13 +1,13 @@
 name = "Ore Harvester"
-filename = "oreharvester-26.3.0-2.2.jar"
+filename = "oreharvester-26.4.0-2.2.jar"
 side = "server"
 
 [download]
-url = "https://cdn.modrinth.com/data/Xiv4r347/versions/X7DDD1LF/oreharvester-26.3.0-2.2.jar"
+url = "https://cdn.modrinth.com/data/Xiv4r347/versions/6oIzWeCr/oreharvester-26.4.0-2.2.jar"
 hash-format = "sha512"
-hash = "209ef2bd54343fcfd31de4e117a0f9a59bd7346b9de61e503e176bfc518a2e4382a99ce0cbda10eecb3f75c93b54cd5b34b674a13de9c83598f00395b60b77c5"
+hash = "de0f989e51baac2836cc3f32ef559bbcf14845cd6c45402f54c37ff131a3e18a45aa9e5b423c43a0a53732d4f76e1d9156f477e65c99b092ae188606114ddc15"
 
 [update]
 [update.modrinth]
 mod-id = "Xiv4r347"
-version = "X7DDD1LF"
+version = "6oIzWeCr"
